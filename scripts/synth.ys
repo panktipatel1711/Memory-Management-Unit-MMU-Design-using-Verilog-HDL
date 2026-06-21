@@ -1,0 +1,3 @@
+read_verilog rtl/*.v
+synth -top mmu
+stat
